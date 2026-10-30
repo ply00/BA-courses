@@ -11,10 +11,22 @@
             "id": "d7a2ceb3addfd39c",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "pdf",
+              "state": {
+                "file": "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Medicines Co"
+            }
+          },
+          {
+            "id": "e6c5a0cffd87102c",
+            "type": "leaf",
+            "state": {
+              "type": "hearth-home-view",
               "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "icon": "hearth-crystal",
+              "title": "主页"
             }
           }
         ]
@@ -79,10 +91,11 @@
               "type": "recent-files",
               "state": {},
               "icon": "clock",
-              "title": "Recent Files"
+              "title": "Recent files"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -218,7 +231,7 @@
               "type": "copilot-chat-view",
               "state": {},
               "icon": "message-square",
-              "title": "Copilot"
+              "title": "Copilot (Quick Chat)"
             }
           }
         ],
@@ -226,7 +239,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 490.5
+    "width": 302.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -238,23 +251,25 @@
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "templater-obsidian:Templater": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "remotely-save:Remotely Save": false,
-      "copilot:Open Copilot Chat": false,
       "obsidian-advanced-slides:Show Slide Preview": false,
-      "obsidian-importer:Open Importer": false,
       "obsidian-kanban:Create new board": false,
       "omnisearch:Omnisearch": false,
-      "smart-connections:Smart Connections: Open connections view": false,
+      "claudian:Open Claudian": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "copilot:Open Copilot Agent Chat": false,
+      "obsidian-importer:导入笔记": false,
+      "hearth:打开 Hearth 主页": false,
       "smart-connections:Smart Connections: Open random connection": false,
-      "smart-connections:Smart Lookup: Open lookup view": false,
-      "claudian:Open Claudian": false
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "3e7cbc8e360d3dc1",
+  "active": "d7a2ceb3addfd39c",
   "lastOpenFiles": [
+    "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf",
     "123.md",
     "attachments/images.png",
     "attachments",
