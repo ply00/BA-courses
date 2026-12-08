@@ -341,7 +341,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "3.3.1",
-  "lastShownStartupVersion": "4.0.16",
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -415,7 +415,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
+        "description": "Use the default model (currently Qwen3.8-27B-UD-Q4_K_M[1m])"
       },
       "configuredModelId": "2edd2ea9-4cac-4eb8-b2e7-3fd6e2ab8e16",
       "configuredAt": 1790367582315
@@ -424,8 +424,8 @@
       "providerId": "3219a683-e992-4977-9354-07245feffd3f",
       "info": {
         "id": "opus",
-        "displayName": "Opus",
-        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
+        "displayName": "Qwen3.8-27B-UD-Q4_K_M",
+        "description": "Custom Opus model"
       },
       "configuredModelId": "a15dbb04-fc7a-4e5f-9bad-96858840dac5",
       "configuredAt": 1790367582316
@@ -434,8 +434,8 @@
       "providerId": "3219a683-e992-4977-9354-07245feffd3f",
       "info": {
         "id": "sonnet",
-        "displayName": "Sonnet",
-        "description": "Sonnet 5.5 · Efficient for routine tasks · $2/$10 per Mtok"
+        "displayName": "Qwen3.8-27B-UD-Q4_K_M",
+        "description": "Custom Sonnet model"
       },
       "configuredModelId": "2ccd09fa-1fd9-4da7-b89e-d89289afe882",
       "configuredAt": 1790367582316
@@ -444,8 +444,8 @@
       "providerId": "3219a683-e992-4977-9354-07245feffd3f",
       "info": {
         "id": "haiku",
-        "displayName": "Haiku",
-        "description": "Haiku 5.5 · Fastest for quick answers · $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100k)"
+        "displayName": "Qwen3.8-27B-UD-Q4_K_M",
+        "description": "Custom Haiku model"
       },
       "configuredModelId": "6d335c54-dc4e-4584-bf1e-b0095bb1e306",
       "configuredAt": 1790367582316
@@ -552,25 +552,6 @@
         }
       },
       {
-        "id": "deepseek-v4-flash-0731",
-        "displayName": "DeepSeek V4 Flash 0731",
-        "description": "The July 2026 DeepSeek V4 Flash snapshot: fast, cheap, and broadly capable.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      {
         "id": "deepseek-v4.1-flash",
         "displayName": "DeepSeek V4.1 Flash",
         "description": "Fast multimodal reasoning for coding and agentic tasks.",
@@ -632,11 +613,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "temperature": 0.1,

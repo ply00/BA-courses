@@ -20,6 +20,16 @@
             }
           },
           {
+            "id": "9456e212360f9ba4",
+            "type": "leaf",
+            "state": {
+              "type": "smart-release-notes-view",
+              "state": {},
+              "icon": "file-text",
+              "title": "Release Notes"
+            }
+          },
+          {
             "id": "e6c5a0cffd87102c",
             "type": "leaf",
             "state": {
@@ -29,7 +39,8 @@
               "title": "主页"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -267,7 +278,7 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "d7a2ceb3addfd39c",
+  "active": "9456e212360f9ba4",
   "lastOpenFiles": [
     "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf",
     "123.md",
