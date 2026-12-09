@@ -4,33 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a5b519af401b76ff",
+        "id": "3e5a7d163e42583e",
         "type": "tabs",
         "children": [
           {
-            "id": "d7a2ceb3addfd39c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Medicines Co"
-            }
-          },
-          {
-            "id": "9456e212360f9ba4",
-            "type": "leaf",
-            "state": {
-              "type": "smart-release-notes-view",
-              "state": {},
-              "icon": "file-text",
-              "title": "Release Notes"
-            }
-          },
-          {
-            "id": "e6c5a0cffd87102c",
+            "id": "16f2ece358550d50",
             "type": "leaf",
             "state": {
               "type": "hearth-home-view",
@@ -39,8 +17,7 @@
               "title": "主页"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -254,6 +231,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "hearth:打开 Hearth 主页": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -272,19 +250,19 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false,
       "copilot:Open Copilot Agent Chat": false,
       "obsidian-importer:导入笔记": false,
-      "hearth:打开 Hearth 主页": false,
       "smart-connections:Smart Connections: Open random connection": false,
       "smart-connections:Smart Connections: Open connections view": false,
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "9456e212360f9ba4",
+  "active": "16f2ece358550d50",
   "lastOpenFiles": [
-    "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf",
+    "README.md",
+    "copilot/copilot-custom-prompts/Generate glossary.md",
     "123.md",
+    "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf",
     "attachments/images.png",
     "attachments",
-    "README.md",
     "11.md",
     "rs-test-folder-OX4NS-xjciYu1V9bwPWfs",
     "copilot/copilot-custom-prompts/Clip Web Page.md",
@@ -292,7 +270,6 @@
     "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
     "copilot/copilot-custom-prompts/Rewrite as tweet.md",
     "copilot/copilot-custom-prompts/Remove URLs.md",
-    "copilot/copilot-custom-prompts/Generate glossary.md",
     "copilot/copilot-custom-prompts/Generate table of contents.md",
     "copilot/copilot-custom-prompts/Make longer.md",
     "copilot/copilot-custom-prompts/Make shorter.md",

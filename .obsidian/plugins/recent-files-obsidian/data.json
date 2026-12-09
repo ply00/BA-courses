@@ -1,16 +1,12 @@
 {
   "recentFiles": [
     {
-      "basename": "Medicines Co",
-      "path": "file:C:/Users/Leon5090/Desktop/待确认/Medicines Co.pdf"
-    },
-    {
-      "basename": "123",
-      "path": "123.md"
-    },
-    {
       "basename": "README",
       "path": "README.md"
+    },
+    {
+      "basename": "Generate glossary",
+      "path": "copilot/copilot-custom-prompts/Generate glossary.md"
     }
   ],
   "omittedPaths": [],
